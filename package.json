@@ -62,7 +62,7 @@
   "devDependencies": {
     "@babel/core": "^7.14.3",
     "@babel/preset-env": "^7.14.4",
-    "@commitlint/cli": "^12.1.4",
+    "@commitlint/cli": "^19.0.0",
     "@commitlint/config-conventional": "^12.1.4",
     "@rollup/plugin-replace": "^2.4.2",
     "@stencil/core": "^2.5.2",
