@@ -87,7 +87,7 @@
     "jest-cli": "^26.6.3",
     "jest-config": "^26.6.3",
     "jest-environment-node": "^26.6.2",
-    "jest-junit": "^12.1.0",
+    "jest-junit": "^17.0.0",
     "jsdom": "^16.6.0",
     "lint-staged": "^11.0.0",
     "marked": "^2.0.7",
